@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>STRYDE Admin</title>
+<style>body{background:#101010;color:#fff;font:15px system-ui;max-width:900px;margin:auto;padding:20px}input,select,textarea,button{font:inherit;padding:9px;margin:4px 0;background:#202020;color:#fff;border:1px solid #444}button{background:#ff5a1f;color:#101010;font-weight:700}label{display:block}label input,label textarea{display:block;width:100%;box-sizing:border-box}article{border-top:1px solid #333;padding:10px 0}[hidden]{display:none}#msg{color:#ff8a5c}</style></head><body>
+<h1>STRYDE admin</h1><p id="msg" role="status"></p>
+<form id="login"><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button>Log in</button></form>
+<main id="app" hidden><button id="out">Log out</button>
+<h2>Site customisation</h2><form id="site"></form>
+<h2>Products</h2><select id="pick"></select><form id="prod"></form>
+<h2>Orders</h2><div id="orders"></div></main>
+<script src="js/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/admin.js"></script></body></html>
